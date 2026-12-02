@@ -101,12 +101,12 @@ const translations = {
     'properties.bathrooms': 'Bathrooms:',
     'properties.semicovered': 'Semi-covered area:',
     'properties.storage': 'Storage unit:',
-    'properties.p2.type': 'Apartment in Plaza Portezuelo,',
-    'properties.p2.desc1': 'Bright 3-room apartment (unit A) on the 2nd floor of Plaza Portezuelo, Plaza 1, Nordelta, with open views of the trees.',
+    'properties.p2.type': 'Apartment in Portezuelo,',
+    'properties.p2.desc1': 'Bright corner 3-room apartment (unit 2nd A), on the left-hand corner of the Plaza 1 building, Portezuelo neighborhood, Nordelta, with open views of the trees.',
     'properties.p2.desc2': '70.40 m² in total: a living-dining room with air conditioning opening onto a semi-covered balcony with grill, a kitchen with a separate laundry area, a main bedroom with walk-in closet, a second bedroom with built-in wardrobe, two full bathrooms, a storage unit and a parking space.',
     'properties.p2.garage.value': '1 space (12 m²)',
     'properties.p2.outdoor.value': 'Balcony with grill',
-    'properties.p2.highlight': 'Highlight: walk-in closet in the main bedroom, two full bathrooms and a balcony with grill overlooking the greenery.',
+    'properties.p2.highlight': 'Highlight: corner unit with extra natural light, walk-in closet in the main bedroom, two full bathrooms and a balcony with grill overlooking the greenery.',
 
     // Contact section
     'contact.title': 'Contact',
@@ -216,12 +216,12 @@ const translations = {
     'properties.bathrooms': 'Badezimmer:',
     'properties.semicovered': 'Halbüberdachte Fläche:',
     'properties.storage': 'Abstellraum:',
-    'properties.p2.type': 'Wohnung in Plaza Portezuelo,',
-    'properties.p2.desc1': 'Helle 3-Zimmer-Wohnung (Einheit A) im 2. Stock von Plaza Portezuelo, Plaza 1, Nordelta, mit freiem Blick ins Grüne.',
+    'properties.p2.type': 'Wohnung in Portezuelo,',
+    'properties.p2.desc1': 'Helle 3-Zimmer-Eckwohnung (Einheit 2. A) an der linken Ecke des Gebäudes Plaza 1, Viertel Portezuelo, Nordelta, mit freiem Blick ins Grüne.',
     'properties.p2.desc2': '70,40 m² Gesamtfläche: Wohn-Esszimmer mit Klimaanlage und Zugang zu einem halbüberdachten Balkon mit Grill, Küche mit separatem Hauswirtschaftsbereich, Hauptschlafzimmer mit begehbarem Kleiderschrank, zweites Schlafzimmer mit Einbauschrank, zwei vollständige Bäder, Abstellraum und Stellplatz.',
     'properties.p2.garage.value': '1 Stellplatz (12 m²)',
     'properties.p2.outdoor.value': 'Balkon mit Grill',
-    'properties.p2.highlight': 'Besonderheit: begehbarer Kleiderschrank im Hauptschlafzimmer, zwei vollständige Bäder und ein Balkon mit Grill und Blick ins Grüne.',
+    'properties.p2.highlight': 'Besonderheit: Ecklage mit viel Tageslicht, begehbarer Kleiderschrank im Hauptschlafzimmer, zwei vollständige Bäder und ein Balkon mit Grill und Blick ins Grüne.',
 
     // Contact section
     'contact.title': 'Kontakt',
@@ -331,12 +331,12 @@ const translations = {
     'properties.bathrooms': 'Baños:',
     'properties.semicovered': 'Superficie semicubierta:',
     'properties.storage': 'Baulera:',
-    'properties.p2.type': 'Departamento en Plaza Portezuelo,',
-    'properties.p2.desc1': 'Luminoso departamento de 3 ambientes (unidad A), en el 2.º piso de Plaza Portezuelo, Plaza 1, Nordelta, con vista abierta a la arboleda.',
+    'properties.p2.type': 'Departamento en Portezuelo,',
+    'properties.p2.desc1': 'Luminoso departamento esquinero de 3 ambientes (unidad 2º A), ubicado en la esquina izquierda del Edificio Plaza 1, Barrio Portezuelo, Nordelta, con vista abierta a la arboleda.',
     'properties.p2.desc2': 'Cuenta con 70,40 m² totales, distribuidos en living comedor con aire acondicionado y salida a balcón semicubierto con parrilla, cocina con lavadero independiente, dormitorio principal con vestidor, segundo dormitorio con placard, dos baños completos, baulera y cochera.',
     'properties.p2.garage.value': '1 unidad (12 m²)',
     'properties.p2.outdoor.value': 'Balcón con parrilla',
-    'properties.p2.highlight': 'Diferencial: vestidor en el dormitorio principal, dos baños completos y balcón con parrilla con vista al verde.',
+    'properties.p2.highlight': 'Diferencial: unidad esquinera con mucha luz natural, vestidor en el dormitorio principal, dos baños completos y balcón con parrilla con vista al verde.',
 
     // Contact section
     'contact.title': 'Contacto',
